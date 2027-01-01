@@ -6,8 +6,8 @@
 
 _Hanyang University · Data Science · 2026_
 
-[![브랜치](https://img.shields.io/badge/branch-research%2FQuotaServe-blue?style=flat-square&logo=git)](https://github.com/zero-uuuuk/QuotaServe/tree/research/QuotaServe)
-[![vLLM 포크](https://img.shields.io/badge/based%20on-vLLM-6c47ff?style=flat-square&logo=pytorch)](https://github.com/zero-uuuuk/vllm)
+[![브랜치](https://img.shields.io/badge/branch-research%2FQuotaServe-blue?style=flat-square&logo=git)](https://github.com/QuotaServe/QuotaServe/tree/research/QuotaServe)
+[![vLLM 포크](https://img.shields.io/badge/based%20on-vLLM-6c47ff?style=flat-square&logo=pytorch)](https://github.com/QuotaServe/vllm)
 [![GPU 평가 환경](https://img.shields.io/badge/evaluation-NVIDIA%20A10G-orange?style=flat-square)](002_serving_experiments/README.md#gpu-환경-준비)
 
 </div>
@@ -37,7 +37,7 @@ QuotaServe/
 
 ## 환경
 
-두 저장소를 같은 상위 디렉토리에 둔다. vLLM 포크에 캐시 정책 구현이 있고, QuotaServe에서 실험을 실행한다. [vLLM 포크](https://github.com/zero-uuuuk/vllm) · [GPU 실험 준비](002_serving_experiments/README.md#gpu-환경-준비)
+두 저장소를 같은 상위 디렉토리에 둔다. vLLM 포크에 캐시 정책 구현이 있고, QuotaServe에서 실험을 실행한다. [vLLM 포크](https://github.com/QuotaServe/vllm) · [GPU 실험 준비](002_serving_experiments/README.md#gpu-환경-준비)
 
 ```text
 workspace/
